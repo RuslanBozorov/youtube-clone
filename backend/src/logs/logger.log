@@ -1,0 +1,45 @@
+2026-03-09 15:38:27 WARN [GET : /api/files/oneUser] MESSAGE: jwt expired  META: {
+  "name": "TokenExpiredError"
+}
+2026-03-09 15:38:46 WARN [POST : /api/files] MESSAGE: jwt expired  META: {
+  "name": "TokenExpiredError"
+}
+2026-03-09 15:38:51 WARN [GET : /api/files/oneUser] MESSAGE: jwt expired  META: {
+  "name": "TokenExpiredError"
+}
+2026-03-09 15:39:14 WARN [POST : /api/files] MESSAGE: jwt expired  META: {
+  "name": "TokenExpiredError"
+}
+2026-03-09 15:39:21 WARN [GET : /api/files/oneUser] MESSAGE: jwt expired  META: {
+  "name": "TokenExpiredError"
+}
+2026-03-09 15:39:25 WARN [GET : /api/message/23] MESSAGE: jwt expired  META: {
+  "name": "TokenExpiredError"
+}
+2026-03-09 15:39:26 WARN [GET : /api/message/22] MESSAGE: jwt expired  META: {
+  "name": "TokenExpiredError"
+}
+2026-03-09 15:39:29 WARN [GET : /api/message/23] MESSAGE: jwt expired  META: {
+  "name": "TokenExpiredError"
+}
+2026-03-09 15:39:32 WARN [GET : /api/message/22] MESSAGE: jwt expired  META: {
+  "name": "TokenExpiredError"
+}
+2026-03-09 15:39:42 WARN [GET : /api/message/23] MESSAGE: jwt expired  META: {
+  "name": "TokenExpiredError"
+}
+2026-03-09 15:39:43 WARN [GET : /api/message/22] MESSAGE: jwt expired  META: {
+  "name": "TokenExpiredError"
+}
+2026-03-09 15:39:47 WARN [POST : /api/message/22] MESSAGE: jwt expired  META: {
+  "name": "TokenExpiredError"
+}
+2026-03-09 15:42:14 WARN [GET : /api/files/oneUser] MESSAGE: jwt expired  META: {
+  "name": "TokenExpiredError"
+}
+2026-03-09 15:42:27 WARN [POST : /api/files] MESSAGE: jwt expired  META: {
+  "name": "TokenExpiredError"
+}
+2026-03-09 15:49:42 WARN [GET : /api/files/24] MESSAGE: User Not found  META: {
+  "name": "BadRequestError"
+}
